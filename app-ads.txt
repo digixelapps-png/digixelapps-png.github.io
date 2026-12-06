@@ -1,0 +1,4 @@
+# app-ads.txt for Digixel (OUTWIT)
+# AdMob: replace pub-0000000000000000 with your publisher ID (AdMob → Settings → Account information).
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+# Unity Ads and AppLovin: add the lines from their dashboards below.

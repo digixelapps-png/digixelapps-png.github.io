@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>OUTWIT</title>
+  <!-- Same three arrows as the in-game logo (Doodle), y flipped for SVG -->
+  <polyline points="80,330 80,200 200,200 200,112" stroke="#D04A36" stroke-width="26"/>
+  <polygon points="200,58 236,118 164,118" fill="#D04A36"/>
+  <polyline points="140,330 300,330 300,262" stroke="#1F2A44" stroke-width="26"/>
+  <polygon points="300,208 336,268 264,268" fill="#1F2A44"/>
+  <polyline points="260,70 330,70 330,118" stroke="#3E8E4E" stroke-width="26"/>
+  <polygon points="330,172 294,112 366,112" fill="#3E8E4E"/>
+</svg>

@@ -1,10 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <title>OUTWIT</title>
-  <!-- Same three arrows as the in-game logo (Doodle), y flipped for SVG -->
-  <polyline points="80,330 80,200 200,200 200,112" stroke="#D04A36" stroke-width="26"/>
-  <polygon points="200,58 236,118 164,118" fill="#D04A36"/>
-  <polyline points="140,330 300,330 300,262" stroke="#1F2A44" stroke-width="26"/>
-  <polygon points="300,208 336,268 264,268" fill="#1F2A44"/>
-  <polyline points="260,70 330,70 330,118" stroke="#3E8E4E" stroke-width="26"/>
-  <polygon points="330,172 294,112 366,112" fill="#3E8E4E"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <title>Digixel</title>
+  <style>.d{fill:#1F2A44}@media (prefers-color-scheme:dark){.d{fill:#F2EDE3}}</style>
+  <!-- Breakout D: rounded D with a square pixel cut out, one red pixel breaking away -->
+  <path class="d" fill-rule="evenodd" d="M28 10 H50 A40 40 0 0 1 50 90 H28 Q20 90 20 82 V18 Q20 10 28 10 Z M39 38 H53 Q58 38 58 43 V57 Q58 62 53 62 H39 Q34 62 34 57 V43 Q34 38 39 38 Z"/>
+  <rect x="78" y="5" width="15" height="15" rx="4" fill="#D04A36"/>
 </svg>

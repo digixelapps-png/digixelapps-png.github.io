@@ -9,6 +9,8 @@ Static website for **Digixel**, an independent game studio brand. Hosted on GitH
 - `privacy/index.html`: privacy policy for all Digixel games. OUTWIT's `AdConfig.PrivacyPolicyUrl` points here. It names the ad partners (AdMob, Unity Ads, AppLovin) and Apple/Google purchases. **When a game adds an SDK that collects data, update this page and its "Last updated" date.**
 - `app-ads.txt`: must stay at the site root. One line per ad network, from each dashboard.
 - `assets/style.css`: "Soft Paper" palette and Fredoka/Nunito fonts (self-hosted, SIL OFL, licences in `assets/fonts/`), matching OUTWIT's `UITheme`. Light and dark mode.
+- `assets/logo.svg`: the Digixel logo ("Breakout D": rounded navy D with a square pixel cut out and a red `#D04A36` pixel breaking away). Used as the favicon and on the 404 page; it switches to cream in dark mode. The header draws the same mark inline (`currentColor`) next to the wordmark "Digixel" written with dotless i's whose dots are square red pixels (`.pxi` in `style.css`).
+- `assets/outwit-logo.svg`: OUTWIT's own arrow icon, used only for OUTWIT (home card and the OUTWIT page). Never use it as the studio logo.
 - `.nojekyll`: serve files as-is.
 
 ## Rules
